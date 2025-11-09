@@ -130,7 +130,7 @@ def check(
             nix.flake.update()
 
         with console.status("[bold blue]Building darwin configuration..."):
-            darwin_rebuild.build("--flake", f"{nix_dir}#{configuration}")
+            darwin_rebuild.build("--flake", f".#{configuration}")
 
         with console.status("[bold blue]Running diff..."):
             with diff_file.open("w") as f:
